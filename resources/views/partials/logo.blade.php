@@ -1,0 +1,1 @@
+<svg class="logo" viewBox="0 0 48 48" role="img" aria-label="{{ __('site.home_label') }}" focusable="false"><rect x="0" y="0" width="48" height="10"/><rect x="0" y="0" width="10" height="48"/><rect x="0" y="38" width="48" height="10"/><rect x="38" y="22" width="10" height="26"/><rect class="a" x="22" y="22" width="26" height="9"/></svg>
